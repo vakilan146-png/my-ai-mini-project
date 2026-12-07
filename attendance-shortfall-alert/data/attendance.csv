@@ -1,0 +1,101 @@
+student_id,section,subject,classes_held,classes_attended,remaining_classes
+STU1001,Section A,Mathematics,40,29,12
+STU1002,Section A,Physics,40,28,3
+STU1003,Section B,Chemistry,40,30,8
+STU1004,Section B,English,0,0,10
+STU1005,Section E,English,34,20,8
+STU1006,Section A,Biology,34,27,13
+STU1007,Section B,Mathematics,39,21,4
+STU1008,Section C,Physics,32,26,8
+STU1009,Section D,Chemistry,47,40,11
+STU1010,Section E,Computer Science,30,21,16
+STU1011,Section A,English,43,25,10
+STU1012,Section B,Biology,36,25,16
+STU1013,Section C,Mathematics,45,42,19
+STU1014,Section D,Physics,38,31,8
+STU1015,Section E,Chemistry,38,38,13
+STU1016,Section A,Computer Science,38,20,7
+STU1017,Section B,English,33,21,7
+STU1018,Section C,Biology,30,22,15
+STU1019,Section D,Mathematics,33,32,4
+STU1020,Section E,Physics,42,42,16
+STU1021,Section A,Chemistry,32,21,6
+STU1022,Section B,Computer Science,46,45,19
+STU1023,Section C,English,35,17,14
+STU1024,Section D,Biology,45,32,16
+STU1025,Section E,Mathematics,34,19,5
+STU1026,Section A,Physics,48,32,22
+STU1027,Section B,Chemistry,47,30,22
+STU1028,Section C,Computer Science,40,22,8
+STU1029,Section D,English,39,21,16
+STU1030,Section E,Biology,39,23,8
+STU1031,Section A,Mathematics,42,24,19
+STU1032,Section B,Physics,31,29,9
+STU1033,Section C,Chemistry,40,37,21
+STU1034,Section D,Computer Science,34,18,9
+STU1035,Section E,English,34,34,5
+STU1036,Section A,Biology,42,25,9
+STU1037,Section B,Mathematics,36,35,12
+STU1038,Section C,Physics,46,33,22
+STU1039,Section D,Chemistry,41,20,12
+STU1040,Section E,Computer Science,41,33,8
+STU1041,Section A,English,42,35,22
+STU1042,Section B,Biology,31,16,14
+STU1043,Section C,Mathematics,35,18,7
+STU1044,Section D,Physics,37,27,21
+STU1045,Section E,Chemistry,46,31,19
+STU1046,Section A,Computer Science,42,36,16
+STU1047,Section B,English,35,29,5
+STU1048,Section C,Biology,45,29,4
+STU1049,Section D,Mathematics,32,22,22
+STU1050,Section E,Physics,34,17,17
+STU1051,Section A,Chemistry,46,34,11
+STU1052,Section B,Computer Science,41,30,9
+STU1053,Section C,English,33,32,14
+STU1054,Section D,Biology,31,26,12
+STU1055,Section E,Mathematics,38,29,14
+STU1056,Section A,Physics,38,29,6
+STU1057,Section B,Chemistry,39,31,5
+STU1058,Section C,Computer Science,31,17,8
+STU1059,Section D,English,40,40,7
+STU1060,Section E,Biology,32,30,7
+STU1061,Section A,Mathematics,43,23,16
+STU1062,Section B,Physics,48,44,17
+STU1063,Section C,Chemistry,47,33,18
+STU1064,Section D,Computer Science,39,34,7
+STU1065,Section E,English,33,19,15
+STU1066,Section A,Biology,39,21,15
+STU1067,Section B,Mathematics,41,25,8
+STU1068,Section C,Physics,39,20,17
+STU1069,Section D,Chemistry,40,35,22
+STU1070,Section E,Computer Science,33,31,11
+STU1071,Section A,English,42,22,21
+STU1072,Section B,Biology,44,24,4
+STU1073,Section C,Mathematics,30,21,11
+STU1074,Section D,Physics,33,26,11
+STU1075,Section E,Chemistry,40,34,4
+STU1076,Section A,Computer Science,44,39,20
+STU1077,Section B,English,43,29,21
+STU1078,Section C,Biology,41,28,11
+STU1079,Section D,Mathematics,43,43,10
+STU1080,Section E,Physics,38,20,19
+STU1081,Section A,Chemistry,43,31,17
+STU1082,Section B,Computer Science,41,23,17
+STU1083,Section C,English,31,27,6
+STU1084,Section D,Biology,33,23,5
+STU1085,Section E,Mathematics,31,20,16
+STU1086,Section A,Physics,40,37,12
+STU1087,Section B,Chemistry,32,21,6
+STU1088,Section C,Computer Science,43,40,4
+STU1089,Section D,English,48,41,11
+STU1090,Section E,Biology,34,27,22
+STU1091,Section A,Mathematics,33,19,11
+STU1092,Section B,Physics,36,18,4
+STU1093,Section C,Chemistry,45,23,11
+STU1094,Section D,Computer Science,36,33,5
+STU1095,Section E,English,48,30,16
+STU1096,Section A,Biology,31,26,18
+STU1097,Section B,Mathematics,35,33,5
+STU1098,Section C,Physics,46,42,17
+STU1099,Section D,Chemistry,39,21,12
+STU1100,Section E,Computer Science,32,22,15
